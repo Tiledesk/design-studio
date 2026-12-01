@@ -7,6 +7,9 @@
 ### **Copyrigth**: 
 *Tiledesk SRL*
 
+# features-2612/data-table-ft 01/12/2026
+- **added** (features-2612/data-table-ft): **Data Table** action is shown only when the feature token has `DTB` (`DTB:T`); with `DTB:F` or no `DTB` it is hidden from the actions menu. Flows that already contain it are not affected
+
 # 1.41.3-rc1
 - **added** (features-2611/conditions-when): reply filters offer all 38 comparisons of the Condition, as in the Design Studio V3: besides the 16 they had, *exists*, *does not exist*, *is not empty*, *does not contain*, *does not end with*, *does not match regex*, *is true*, *is false*, the 6 date comparisons and the 8 list comparisons (contains, does not contain, length). They are read by the engine from the `when` formula, so they need tiledesk-chatbot 3.1.3-rc1 or later (stage) and, in production, the release of features-2611/reply-filters-when
 - **added** (features-2611/conditions-when): **Ignore uppercase and lowercase**, a checkbox under the value of text comparisons (is equal to, contains, starts with, ends with and their negations), in the Condition and in reply filters. Off by default. It gives back the case-insensitive filters that new reply filters lost in July (*starts with ignore case*, *contains ignore case*), and makes *ends with* case-insensitive again for whoever needs it
