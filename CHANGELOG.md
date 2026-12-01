@@ -7,6 +7,9 @@
 ### **Copyrigth**: 
 *Tiledesk SRL*
 
+# 1.41.5
+- **added** (features-2612/data-table-ft): **Data Table** action is shown only when the feature token has `DTB` (`DTB:T`); with `DTB:F` or no `DTB` it is hidden from the actions menu. Flows that already contain it are not affected
+
 # 1.41.4
 - **added** (features-2611/conditions-when): reply filters offer all 38 comparisons of the Condition, as in the V3: 22 more than before (exists, does not exist, is not empty, does not contain, does not end with, does not match regex, is true, is false, dates, lists and their length). They need tiledesk-chatbot with features-2611/reply-filters-when (3.1.3-rc1 or later)
 - **added** (features-2611/conditions-when): **Ignore uppercase and lowercase**, a checkbox on text comparisons in the Condition and in reply filters, off by default

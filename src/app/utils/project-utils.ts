@@ -30,6 +30,7 @@ export class ProjectPlanUtils {
         this.checkIfActionCategoryIsInProject(TYPE_ACTION_CATEGORY.VOICE);
         this.checkIfActionCategoryIsInProject(TYPE_ACTION_CATEGORY.VOICE_TWILIO);
         this.checkActionCanShow(TYPE_ACTION.CONNECT_BLOCK)
+        this.checkActionCanShowInFT('DTB', TYPE_ACTION.DATA_TABLE)
     }
 
     public checkIfCanLoad(actionType: TYPE_ACTION | TYPE_ACTION_VXML, actionPlanAvailability: PLAN_NAME): boolean{
