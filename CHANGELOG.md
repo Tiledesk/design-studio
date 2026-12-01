@@ -7,7 +7,7 @@
 ### **Copyrigth**: 
 *Tiledesk SRL*
 
-# features-2612/data-table-ft 01/12/2026
+# 1.42.0-rc4
 - **added** (features-2612/data-table-ft): **Data Table** action is shown only when the feature token has `DTB` (`DTB:T`); with `DTB:F` or no `DTB` it is hidden from the actions menu. Flows that already contain it are not affected
 
 # 1.42.0-rc3
