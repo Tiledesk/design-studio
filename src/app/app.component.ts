@@ -353,7 +353,12 @@ export class AppComponent implements OnInit, AfterViewInit, OnDestroy {
       }).catch(error => {
         this.logger.error('[APP-COMP] initAuthentication SIGNINWITHCUSTOMTOKEN error::', error)
         if(error.status && error.status === 401){
-          // this.goToUnauthDashboardPage()
+          // The stored token was rejected (expired session, rotated signing key...):
+          // drop it, with the dashboard's copy on the same origin, and go to login
+          // instead of leaving a blank studio.
+          this.tiledeskAuthService.logOut()
+          localStorage.removeItem('user')
+          this.goToDashboardLogin()
         }
       })
     } else {
