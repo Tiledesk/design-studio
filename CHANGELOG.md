@@ -7,6 +7,9 @@
 ### **Copyrigth**: 
 *Tiledesk SRL*
 
+# 1.42.2
+- **fixed**: when the server rejects the stored token (expired session, rotated signing key) the studio goes to the dashboard login instead of staying on a blank page
+
 # 1.42.1
 - **added** (features-2612/data-table-ft): **Data Table** action is shown only when the feature token has `DTB` (`DTB:T`); with `DTB:F` or no `DTB` it is hidden from the actions menu. Flows that already contain it are not affected
 
