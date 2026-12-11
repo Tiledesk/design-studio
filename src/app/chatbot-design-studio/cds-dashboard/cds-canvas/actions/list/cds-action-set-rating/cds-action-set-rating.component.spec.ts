@@ -119,6 +119,41 @@ describe('CdsActionSetRatingComponent', () => {
     expect(emitted.length).toBe(1);
   });
 
+  it('a click on the value already picked clears it and saves', () => {
+    component.previewMode = false;
+    fixture.detectChanges();
+    const emitted: any[] = [];
+    component.updateAndSaveAction.subscribe(e => emitted.push(e));
+
+    fixture.nativeElement.querySelectorAll('.rating-value')[3].click();
+    fixture.nativeElement.querySelectorAll('.rating-value')[3].click();
+
+    expect(component.action.rating).toBe('');
+    expect(component.ratingControl.value).toBe('');
+    expect(emitted.length).toBe(2);
+  });
+
+  it('the preview hides the rating row when only the message is set, and shows 1-5 when both are empty', () => {
+    component.intentSelected = { intent_id: 'block-1' } as any;
+    component.previewMode = true;
+    const preview = (): string => fixture.nativeElement.querySelector('.cds-action-preview').textContent;
+
+    fixture.detectChanges();
+    expect(preview()).toContain('CDSCanvas.Rating:');
+    expect(preview()).toContain('1-5');
+
+    component.action.ratingMessage = 'Grazie';
+    fixture.detectChanges();
+    expect(preview()).not.toContain('CDSCanvas.Rating:');
+    expect(preview()).not.toContain('1-5');
+    expect(preview()).toContain('Grazie');
+
+    component.action.rating = '4';
+    fixture.detectChanges();
+    expect(preview()).toContain('CDSCanvas.Rating:');
+    expect(preview()).toContain('4');
+  });
+
   it('the checkbox toggles force update and saves', () => {
     const emitted: any[] = [];
     component.updateAndSaveAction.subscribe(e => emitted.push(e));

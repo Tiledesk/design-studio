@@ -16,7 +16,8 @@
         </div>
     </div>
 
-    <div class="action-row">
+    <!-- Rating vuoto con un commento: si salva solo il commento, e la riga del voto non serve -->
+    <div *ngIf="action?.rating || !action?.ratingMessage" class="action-row">
         <div class="set-attribute-label action-row-left">
             {{'CDSCanvas.Rating' | translate }}:
         </div>

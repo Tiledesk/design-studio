@@ -108,9 +108,11 @@ export class CdsActionSetRatingComponent implements OnInit, OnDestroy {
     this.action[property] = event
   }
 
+  /** Un clic sul valore gia' scelto lo toglie: il campo resta vuoto e si salva solo il commento. */
   onSelectRatingValue(value: string) {
-    this.action.rating = value;
-    this.ratingControl.patchValue(value);
+    const next = this.action.rating === value ? '' : value;
+    this.action.rating = next;
+    this.ratingControl.patchValue(next);
     this.updateAndSaveAction.emit({type: TYPE_UPDATE_ACTION.ACTION, element: this.action});
   }
 
