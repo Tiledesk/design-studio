@@ -7,10 +7,9 @@
 ### **Copyrigth**: 
 *Tiledesk SRL*
 
-# features-2612/set-rating-message-only 11/12/2026
-- **fixed** (features-2612/set-rating-message-only): **Set rating** can save only the comment: leave **Rating** empty and fill **Rating message**. The block preview then shows only the message, and a click on the value already picked among **1**-**5** clears it
-- **changed** (features-2612/set-rating-message-only): the field descriptions of **Set rating** say what the engine does with a **Rating** that is not an integer from 1 to 5 (empty, a variable undefined, null or empty, `0`, a text, written or from a variable): the rating is not set and only the **Rating message** is saved, on the Success exit; **Assign error to** gets a reason only when nothing is saved. Needs tiledesk-chatbot 3.2.8 (stage 3.3.0-rc13): older engines send an empty or invalid rating to the else exit without saving the message
-- **fixed** (features-2612/set-rating-message-only): in the **Set rating** block preview **Success** and **else** are on the right, next to their connectors, as in the other actions
+# 1.42.3
+- **fixed** (features-2612/set-rating-message-only): **Set rating** can save only the **Rating message**, with **Rating** empty or not from 1 to 5; a click on the value already picked clears it. Needs tiledesk-chatbot 3.2.8
+- **fixed** (features-2612/set-rating-message-only): **Set rating** preview: **Success** and **else** next to their connectors
 
 # 1.42.2
 - **fixed**: when the server rejects the stored token (expired session, rotated signing key) the studio goes to the dashboard login instead of staying on a blank page
