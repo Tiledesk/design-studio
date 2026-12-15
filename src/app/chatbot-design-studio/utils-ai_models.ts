@@ -518,6 +518,78 @@ export const DEEPSEEK_MODEL: Array<{ name: string, value: string, description:st
 
 export const OPENAI_MODEL: Array<{ name: string, value: string, description:string, status: "active" | "inactive", min_tokens: number, max_output_tokens: number, reasoning: boolean}> = [
   {
+    name: "GPT-6 Astra",
+    value: "gpt-6-astra",
+    description: "TYPE_GPT_MODEL.gpt-6-astra.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
+    name: "GPT-6.1 Sol",
+    value: "gpt-6.1-sol",
+    description: "TYPE_GPT_MODEL.gpt-6.1-sol.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
+    name: "GPT-6.1 Terra",
+    value: "gpt-6.1-terra",
+    description: "TYPE_GPT_MODEL.gpt-6.1-terra.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
+    name: "GPT-6 Luna",
+    value: "gpt-6-luna",
+    description: "TYPE_GPT_MODEL.gpt-6-luna.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
+    name: "GPT-6 Sol",
+    value: "gpt-6-sol",
+    description: "TYPE_GPT_MODEL.gpt-6-sol.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
+    name: "Gpt-5.6 Sol",
+    value: "gpt-5.6-sol",
+    description: "TYPE_GPT_MODEL.deepseek-chat.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
+    name: "Gpt-5.6 Terra",
+    value: "gpt-5.6-terra",
+    description: "TYPE_GPT_MODEL.deepseek-chat.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
+    name: "Gpt-5.6 Luna",
+    value: "gpt-5.6-luna",
+    description: "TYPE_GPT_MODEL.deepseek-chat.description",
+    status: "active",
+    min_tokens: 1,
+    max_output_tokens: 128000,
+    reasoning: true
+  },
+  {
     name: "Gpt-5.5",
     value: "gpt-5.5",
     description: "TYPE_GPT_MODEL.gpt-5.5.description",

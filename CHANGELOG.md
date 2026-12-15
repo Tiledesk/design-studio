@@ -7,6 +7,9 @@
 ### **Copyrigth**: 
 *Tiledesk SRL*
 
+# 1.40.10-im
+- **added**: new OpenAi models
+
 # 1.40.9-im
 - **added**: noMatch setting section for DTMF voice action
 
